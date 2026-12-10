@@ -1,5 +1,5 @@
 body {
-    background-color:rgb(62,62,62);
+    background-color:rgb(85, 85, 85);
 }
 
 header {
@@ -7,6 +7,21 @@ header {
     color: whitesmoke;
     margin: 0px;
     padding: 30px;
-    border-radius: 20px;
+    border-radius: 15px;
     text-align: center;
+    font-size: 64px;
+}
+.idea {
+    color:white;
+    background-color:rgb(47, 47, 47);
+    padding:15px;
+    margin:0px;
+    border-radius: 15px;
+
+}
+.main-body {
+  background-color:rgb(72, 72, 72);
+  width:auto;
+  padding: 20px;
+  border-radius: 15px;
 }
