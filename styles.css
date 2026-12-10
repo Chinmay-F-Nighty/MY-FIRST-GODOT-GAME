@@ -12,11 +12,13 @@ header {
     font-size: 64px;
 }
 .idea {
-    color:white;
+    font-size: 30px;
+    color:whitesmoke;
     background-color:rgb(47, 47, 47);
     padding:15px;
     margin:0px;
     border-radius: 15px;
+
 
 }
 .main-body {
@@ -24,4 +26,9 @@ header {
   width:auto;
   padding: 20px;
   border-radius: 15px;
+}
+.idea p {
+    font-size:20px;
+    color:whitesmoke;
+    max-width: 800px;
 }
