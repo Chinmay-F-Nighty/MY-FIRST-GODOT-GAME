@@ -1,0 +1,12 @@
+body {
+    background-color:rgb(62,62,62);
+}
+
+header {
+    background-color:rgb(47, 47, 47);
+    color: whitesmoke;
+    margin: 0px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
