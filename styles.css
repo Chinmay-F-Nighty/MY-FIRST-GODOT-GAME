@@ -10,33 +10,40 @@ header {
     border-radius: 15px;
     text-align: center;
     font-size: 64px;
+    font: weight 10px;
 }
 .text {
     display:flex;
     align-items: center;
     font-family:Arial, Helvetica, sans-serif;
-    font-style:bold;
+    font: weight 5px;
     font-size: 35px;
-    gap: 50px;
     color:whitesmoke;
     background-color:rgb(47, 47, 47);
     padding:15px;
     border-radius: 15px;
-    width:auto;
+    width: 100%;
+    gap: 50px;
 
+    
 }
 .text2 {
     display:block;
+    flex: 1;
     text-align:center;
     align-items: center;
     font-family:Arial, Helvetica, sans-serif;
-    font-style:bold;
+    font: weight 5px;;
     font-size: 35px;
     gap: 50px;
     color:whitesmoke;
     background-color:rgb(47, 47, 47);
     padding:15px;
     border-radius: 15px;
+}
+.text2 p {
+    margin-left: auto;
+    margin-right: auto;
 }
 .main-body {
   background-color:rgb(72, 72, 72);
@@ -46,7 +53,7 @@ header {
 }
 .text p {
     font-size:20px;
-    font-style:bold;
+    font: weight 5px;
     font-family:Helvetica, sans-serif,Arial;
     color:whitesmoke;
     max-width: 800px;
@@ -63,5 +70,5 @@ header {
     height: 205px;
     width: 275px;
     text-indent: -9999px;
-
+    flex-shrink:0;
 }
