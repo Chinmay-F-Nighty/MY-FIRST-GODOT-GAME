@@ -21,9 +21,8 @@ header {
     color:whitesmoke;
     background-color:rgb(47, 47, 47);
     padding:15px;
-    margin:0px;
     border-radius: 15px;
-
+    width:auto;
 
 }
 .text2 {
@@ -37,7 +36,6 @@ header {
     color:whitesmoke;
     background-color:rgb(47, 47, 47);
     padding:15px;
-    margin-left:225px;
     border-radius: 15px;
 }
 .main-body {
@@ -51,7 +49,7 @@ header {
     font-style:bold;
     font-family:Helvetica, sans-serif,Arial;
     color:whitesmoke;
-    max-width: 400px;
+    max-width: 800px;
 }
 .undertale {
     background-size:cover;
