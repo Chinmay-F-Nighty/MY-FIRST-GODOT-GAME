@@ -72,5 +72,29 @@ Use `apt` for anything else. Some common ones:
 Run `sudo apt update` first if a package isn't found.
 
 If something you need won't install, or isn't working, ask in #spaces on Slack!
-# MY-FIRST-GODOT-GAME
-# MY-FIRST-GODOT-GAME
+# MyFirstGodotGame-website
+This is a small website i made for phantom. It contains a small about me and information such as my inspiration, bugs and how i learned GD script. 
+It is a static site.
+![awesome gif](NO GIF YET)
+## HOW THIS WAS MADE
+*example for this site*
+this project was made with normal CSS and HTML
+Inside of Hack Spaces, The only problems that i ran into while making this would be super simple layout and design issues, 
+The original plan was dull gray and looked bad, but after a full restyling it looks much better.
+
+## heres how to run the project
+1. Clone the source code to your device
+```sh
+git clone https://github.com/Chinmay-F-Nighty/MY-FIRST-GODOT-GAME
+```
+
+2. Use VSCode (With the LiveServer Extension)
+    1.Open the file in VScode
+    2.Install LiveServer extension
+    3.Right click on code and press Open with LiveServer.
+
+
+and be joyous!
+
+## AI DISCLOSURE
+There was not any AI usage when it came to creating code. It was only used when I needed help debugging because in the scenario i couldn't figure it outmyself. Also used with generating what colors would look nice together because my color choices are horrible.
