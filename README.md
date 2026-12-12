@@ -6,10 +6,8 @@ It was made as sort of a DevBlog for my First ever godot game called WEAVE!
 It contains a small About Me section and information such as my inspiration, bugs and how i learned GD script. 
 It is a static site.
 <img width="1902" height="882" alt="Screenshot 2026-12-11 174240" src="https://github.com/user-attachments/assets/aa1cd3ba-4054-4590-81b5-83ac15212653" />
-
-https://github.com/user-attachments/assets/cded65ce-5c8f-44bd-9279-abb3348ad472
-
 <img width="1892" height="900" alt="Screenshot 2026-12-11 174321" src="https://github.com/user-attachments/assets/4c078ff5-58b0-4254-a776-9b1c3c0d2e11" />
+https://github.com/user-attachments/assets/cded65ce-5c8f-44bd-9279-abb3348ad472
 <img width="1919" height="690" alt="Screenshot 2026-12-11 213248" src="https://github.com/user-attachments/assets/7eb108d1-8a6d-4925-81c6-38ad117c8ddb" />
 
 ## HOW THIS WAS MADE
