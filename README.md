@@ -3,7 +3,7 @@
 
 This is a small website I made for Hack Club Phantom. 
 It was made as sort of a DevBlog for my First ever godot game called WEAVE!
-It contains a small About Me section and information such as my inspiration, bugs and how i learned GD script. 
+It contains a small About Me section and information such as my inspiration,and how i learned GD script. 
 It is a static site.
 <img width="1917" height="620" alt="Screenshot 2026-12-11 213909" src="https://github.com/user-attachments/assets/384f2641-27b4-4da6-954f-23a4d50d7420" />
 <img width="1919" height="724" alt="Screenshot 2026-12-11 213933" src="https://github.com/user-attachments/assets/2473173a-d8c8-4e32-a4bd-846cc8b269d9" />
