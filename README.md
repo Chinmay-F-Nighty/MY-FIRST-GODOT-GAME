@@ -7,7 +7,11 @@ It contains a small About Me section and information such as my inspiration, bug
 It is a static site.
 <img width="1917" height="620" alt="Screenshot 2026-12-11 213909" src="https://github.com/user-attachments/assets/384f2641-27b4-4da6-954f-23a4d50d7420" />
 <img width="1919" height="724" alt="Screenshot 2026-12-11 213933" src="https://github.com/user-attachments/assets/2473173a-d8c8-4e32-a4bd-846cc8b269d9" />
-https://github.com/user-attachments/assets/cded65ce-5c8f-44bd-9279-abb3348ad472
+
+
+https://github.com/user-attachments/assets/6bf89a00-7582-41e5-bdfc-f752a22dfae7
+
+
 <img width="1901" height="629" alt="Screenshot 2026-12-11 214007" src="https://github.com/user-attachments/assets/bd03599d-1a32-4d61-b72a-d5073ab68f56" />
 
 
