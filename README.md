@@ -38,4 +38,4 @@ git clone https://github.com/Chinmay-F-Nighty/MY-FIRST-GODOT-GAME
 
 
 ## AI DISCLOSURE
-There was not any AI usage when it came to creating code. It was only used when I needed help debugging because in the scenario i couldn't figure it outmyself. Also used with generating what colors would look nice together because my color choices are horrible.
+There was not any AI usage when it came to creating code. It was only used when I needed help debugging because in the scenario i couldn't figure it out myself. Also used with generating what colors would look nice together because my color choices are horrible.
