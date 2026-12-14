@@ -118,7 +118,6 @@ header {
     color:rgb(255, 48, 48, 0.825)
 }
 
-
 .undertale {
     background-size:cover;
     background-position: center;
@@ -128,12 +127,17 @@ header {
     border-width:4px;
     border-radius: 15px;
     box-shadow:0 0 25px 5px #5be37d;
-    background-size: 275px;
     height: 205px;
     width: 275px;
     text-indent: -9999px;
     flex-shrink:0;
+    animation: fade-in linear;
+    animation-timeline: view();
+    animation-range-start: 0px ;
+    animation-range-end: 500px;
+
 }
+
 .vdeogif {
 
     background-color: rgba(255, 255, 255, 0.12);
@@ -221,4 +225,28 @@ header {
     padding:10px;
     box-shadow: 0 0 25px 5px #5be37d;
     border-color: #5be37d;
+}
+@keyframes fade-in {
+    from {scale: .8; opacity: 0;}
+    to { scale: 1; opacity: 1;}
+
+
+}
+.text .tex1 {
+    animation: fade-in linear;
+    animation-timeline: view();
+    animation-range-start: 0px ;
+    animation-range-end: 250px;
+}
+.text .tex2 {
+    animation: fade-in linear;
+    animation-timeline: view();
+    animation-range-start: 20px;
+    animation-range-end: 350px;
+}
+.text .tex3 {
+    animation: fade-in linear;
+    animation-timeline: view();
+    animation-range-start: 40px;
+    animation-range-end: 450px;
 }
