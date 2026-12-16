@@ -1,5 +1,4 @@
 body {
-    overflow-x: hidden;
     background-color: black;
     background-image:
     linear-gradient(rgba(255, 255 , 255, 0.09) 1px, transparent 1px),
@@ -99,28 +98,11 @@ header {
     font-size: 15px;
     
 }
-.retrolist li {
-    opacity: 0;
+.text .retrolist li {
     position: relative;
     padding-left: 15px;
-    transform: translateX(10px);
-    animation: slidein linear both;
-    animation-timeline: view();
-    animation-range: entry 0px cover 250px;
 
 }
-@keyframes slidein {
-    0% {
-        opacity: 0;
-        transform: translateX(0px);
-    }
-    99.9% {
-        opacity: 0;
-    }
-    100.0% {
-        opacity: 1;
-        transform: translateX(60px);
-    
 .text .retrolist li::marker {
     content: ">";
     position: absolute;
@@ -272,10 +254,4 @@ header {
     animation-timeline: view();
     animation-range-start: 40px;
     animation-range-end: 450px;
-}
-.text .tex5 {
-    animation: fade-in linear;
-    animation-timeline: view();
-    animation-range-start: 45px;
-    animation-range-end: 500px;
 }
